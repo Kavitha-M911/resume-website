@@ -1,0 +1,4 @@
+[
+  {"name": "AI-Powered Language Assistant", "about": "Grammar checker and writing improver built with Flask, OpenAI, SQLite and Bootstrap."},
+  {"name": "Website Audit Pro", "about": "Dashboard that audits website security, performance, SEO and accessibility using Node.js and Express."}
+]
