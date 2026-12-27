@@ -17,7 +17,7 @@ $(function () {
 
   // Ajax: load projects from a JSON file
   $("#load").on("click", function () {
-    $.getJSON("projects.json")
+   $.getJSON("projects.json?v=2")
       .done(function (list) {
         $("#projects").empty();
         $.each(list, function (i, p) {
