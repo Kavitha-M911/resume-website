@@ -1,4 +1,7 @@
 [
   {"name": "AI-Powered Language Assistant", "about": "Grammar checker and writing improver built with Flask, OpenAI, SQLite and Bootstrap."},
-  {"name": "Website Audit Pro", "about": "Dashboard that audits website security, performance, SEO and accessibility using Node.js and Express."}
+  {"name": "Website Audit Pro", "about": "Dashboard that audits website security, performance, SEO and accessibility using Node.js and Express."},
+  {"name": "SixthSense AI", "about": "Team-built driver monitoring app with a React frontend and Flask backend."},
+  {"name": "Conversation Mirror", "about": "AI web app that analyses conversations and gives communication feedback."},
+  {"name": "INDIC TOKEN", "about": "Streamlit token optimizer for Kannada, Hindi and Tamil."}
 ]
